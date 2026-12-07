@@ -1,0 +1,578 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050816">
+  <meta name="description" content="Portfolio pribadi Yudistira Panduwinata">
+  <title>Yudistira Panduwinata | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- LOADING -->
+<div id="preloader">
+  <div class="loader-content">
+    <div class="loader-number">
+      <span id="loadPercent">0</span><span class="percent">%</span>
+    </div>
+    <div class="loader-line"><div id="loaderProgress"></div></div>
+    <p id="loaderText">Memuat assets...</p>
+  </div>
+</div>
+
+<canvas id="stars"></canvas>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="#home" class="nav-link active">Home</a>
+  <a href="#about" class="nav-link">About</a>
+  <a href="#portofolio" class="nav-link">Portofolio</a>
+  <a href="#contact" class="nav-link">Contact</a>
+  <button class="sound-btn" id="soundToggle" type="button">♫</button>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="section hero">
+  <div class="hero-content">
+    <span class="eyebrow">WELCOME TO MY PERSONAL WEBSITE</span>
+    <h1>Welcome to<br><span>My Portofolio</span></h1>
+    <h3>Reach &amp; Thrive in Enthusiasm!</h3>
+
+    <p>
+      Halo! Saya seorang mahasiswa yang memiliki ketertarikan
+      pada dunia teknologi, desain, dan pengembangan website.
+      Saya senang mempelajari hal baru dan membuat sesuatu
+      yang bermanfaat melalui teknologi.
+    </p>
+
+    <div class="buttons">
+      <a href="#about" class="btn primary">About Me ↗</a>
+      <a href="#portfolio" class="btn secondary">My Projects</a>
+    </div>
+
+    <div class="socials">
+      <a href="https://vt.tiktok.com/ZSpbnNq38/" target="_blank" rel="noopener">TT</a>
+      <a href="https://www.instagram.com/yuu_dexlyn/" target="_blank" rel="noopener">IG</a>
+      <a href="https://yudistirapanduwinata.wordpress.com/web-portofolio/" target="_blank" rel="noopener">WP</a>
+    </div>
+  </div>
+
+  <!-- KARTU PROFIL -->
+  <div class="hero-card-wrap">
+    <div class="hanging-card" id="profileCard"
+      role="button" tabindex="0"
+      aria-label="Klik kartu untuk melihat QR Instagram"
+      aria-pressed="false">
+
+      <div class="card-inner">
+
+        <!-- DEPAN -->
+        <div class="card-face card-front">
+          <div class="card-top">✦ PERSONAL ID CARD</div>
+          <img class="profile-photo" src="img/profile.jpg" alt="Foto Yudistira Panduwinata">
+          <h3>YUDISTIRA PANDUWINATA</h3>
+          <p>Web Developer</p>
+          <div class="card-bottom">CREATIVE • INNOVATIVE</div>
+          <span class="flip-hint">TAP TO FLIP ↻</span>
+        </div>
+
+        <!-- BELAKANG -->
+        <div class="card-face card-back">
+          <div class="card-top">✦ CONNECT WITH ME</div>
+
+          <div class="instagram-qr">
+            <div class="qr-frame">
+              <img id="instagramQR"
+                src="img/qr code.png"
+                alt="QR Instagram Yudistira Panduwinata">
+            </div>
+            <span>SCAN MY INSTAGRAM</span>
+            <small>@yuu_dexlyn</small>
+          </div>
+
+          <a class="instagram-direct"
+             href="https://www.instagram.com/yuu_dexlyn/"
+             target="_blank" rel="noopener">
+            OPEN INSTAGRAM ↗
+          </a>
+
+          <div class="card-bottom">THANKS FOR VISITING</div>
+          <span class="flip-hint">TAP TO RETURN ↻</span>
+        </div>
+
+      </div>
+    </div>
+
+    <p class="card-hint">Klik kartu untuk melihat QR Instagram</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+
+  <div class="about-grid">
+    <div class="about-heading">
+      <span class="eyebrow">GET TO KNOW ME</span>
+      <h2>Hi, I'm<br><span>Yudistira Panduwinata</span></h2>
+      <a href="#contact" class="btn primary">Contact Me ↗</a>
+    </div>
+
+   <div class="about-photo spiderman-effect">
+  <!-- Foto normal -->
+  <img class="normal-photo"
+       src="img/profile.jpg"
+       alt="Foto Yudistira">
+
+  <!-- Foto Spider-Man -->
+  <img class="spiderman-photo"
+       src="img/spiderman.png"
+       alt="Spider-Man">
+
+  <div class="photo-glow"></div>
+</div>
+
+    <div class="about-description">
+      <h3>Let me introduce myself</h3>
+      <p>
+        Saya adalah seseorang yang tertarik dengan teknologi
+        informasi dan pengembangan aplikasi. Saya terus
+        mengembangkan kemampuan dalam pemrograman, desain
+        antarmuka, dan pengembangan web.
+      </p>
+      <p>
+        Bagi saya, setiap proyek adalah kesempatan untuk belajar,
+        berkreasi, dan menghasilkan sesuatu yang lebih baik.
+      </p>
+      <a href="#portfolio" class="text-link">Lihat portfolio saya →</a>
+    </div>
+  </div>
+
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Education</h3>
+      <div class="info-item">
+        <span class="dot"></span>
+        <div><b>Pendidikan Tinggi</b><small>Mahasiswa</small></div>
+      </div>
+      <div class="info-item">
+        <span class="dot"></span>
+        <div><b>Teknologi Informasi</b><small>Programming &amp; Web Development</small></div>
+      </div>
+    </div>
+
+    <div class="info-card">
+      <h3>Experience</h3>
+      <div class="info-item">
+        <span class="dot"></span>
+        <div><b>Web Development</b><small>Personal Project</small></div>
+      </div>
+      <div class="info-item">
+        <span class="dot"></span>
+        <div><b>UI Design</b><small>Learning &amp; Practice</small></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div><strong>6</strong><span>Projects</span></div>
+    <div><strong>3</strong><span>Certificates</span></div>
+    <div><strong>1+</strong><span>Years Learning</span></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="section">
+
+  <div class="section-heading">
+    <span class="eyebrow">MY CREATIVE WORK</span>
+    <h2>Portfolio</h2>
+    <p>Beberapa karya dan kemampuan yang telah saya pelajari.</p>
+  </div>
+
+  <!-- TAB BUTTONS -->
+  <div class="tabs" role="tablist">
+
+    <button class="tab active"
+      type="button"
+      data-tab="projects">
+      ▣ Projects
+    </button>
+
+    <button class="tab"
+      type="button"
+      data-tab="certificates">
+      ♧ Certificates
+    </button>
+
+    <button class="tab"
+      type="button"
+      data-tab="achievements">
+      ✧ Achievements
+    </button>
+
+    <button class="tab"
+      type="button"
+      data-tab="tech">
+      ⌘ Tech Stack
+    </button>
+
+  </div>
+
+  <!-- PROJECTS -->
+  
+<!-- PROJECTS -->
+<div class="tab-content active" id="projects">
+
+  <section class="portfolio-section">
+
+    <div class="section-heading">
+      <span class="section-label">MY WORK</span>
+      <h2>My <span>Portfolio</span></h2>
+      <p>Beberapa proyek website yang pernah saya buat.</p>
+    </div>
+
+    <div class="project-grid">
+
+      <!-- PROJECT 1 -->
+      <div class="project-card">
+        <a class="project-image"
+           href="https://yudistirapanduwinata25-crypto.github.io/p-11-uts/UTS%20PEMROGRAMAN%201%20GENAP/UTS/"
+           target="_blank" rel="noopener">
+
+          <img src="img/projects/project-1.jpg"
+               alt="UTS Pemrograman 1"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+          <span class="image-fallback">
+            Foto Proyek 1 belum ditemukan
+          </span>
+        </a>
+
+        <h3>UTS Pemrograman 1</h3>
+        <p>Website proyek Ujian Tengah Semester.</p>
+
+        <a class="project-link"
+           href="https://yudistirapanduwinata25-crypto.github.io/p-11-uts/UTS%20PEMROGRAMAN%201%20GENAP/UTS/"
+           target="_blank" rel="noopener">
+          Lihat Proyek ↗
+        </a>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="project-card">
+        <a class="project-image"
+           href="https://yudistirapanduwinata25-crypto.github.io/p-11-uts/p12/"
+           target="_blank" rel="noopener">
+
+          <img src="img/projects/project-2.jpg"
+               alt="Website E-Commerce"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+          <span class="image-fallback">
+            Foto Proyek 2 belum ditemukan
+          </span>
+        </a>
+
+        <h3>Website E-Commerce</h3>
+        <p>Website toko online dan katalog produk.</p>
+
+        <a class="project-link"
+           href="https://yudistirapanduwinata25-crypto.github.io/p-11-uts/p12/"
+           target="_blank" rel="noopener">
+          Lihat Proyek ↗
+        </a>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="project-card">
+        <a class="project-image"
+           href="https://yudistirapanduwinata25-crypto.github.io/p-11-uts/topupzone/"
+           target="_blank" rel="noopener">
+
+          <img src="img/projects/project-3.jpg"
+               alt="Top Up Zone"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+          <span class="image-fallback">
+            Foto Proyek 3 belum ditemukan
+          </span>
+        </a>
+
+        <h3>Top Up Zone</h3>
+        <p>Website layanan top up game.</p>
+
+        <a class="project-link"
+           href="https://yudistirapanduwinata25-crypto.github.io/p-11-uts/topupzone/"
+           target="_blank" rel="noopener">
+          Lihat Proyek ↗
+        </a>
+      </div>
+
+      <!-- PROJECT 4 -->
+      <div class="project-card">
+        <a class="project-image"
+           href="https://yudistirapanduwinata25-crypto.github.io/p-11-uts/kopisenja/"
+           target="_blank" rel="noopener">
+
+          <img src="img/projects/project-4.jpg"
+               alt="Kopi Senja"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+          <span class="image-fallback">
+            Foto Proyek 4 belum ditemukan
+          </span>
+        </a>
+
+        <h3>Kopi Senja</h3>
+        <p>Website pemesanan dan informasi kedai kopi.</p>
+
+        <a class="project-link"
+           href="https://yudistirapanduwinata25-crypto.github.io/p-11-uts/kopisenja/"
+           target="_blank" rel="noopener">
+          Lihat Proyek ↗
+        </a>
+      </div>
+
+      <!-- PROJECT 5 -->
+      <div class="project-card">
+        <a class="project-image"
+           href="https://yudistirapanduwinata25-crypto.github.io/p-11-uts/edutrack/"
+           target="_blank" rel="noopener">
+
+          <img src="img/projects/project-5.jpg"
+               alt="EduTrack"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+          <span class="image-fallback">
+            Foto Proyek 5 belum ditemukan
+          </span>
+        </a>
+
+        <h3>EduTrack</h3>
+        <p>Website edukasi dan pengelolaan pembelajaran.</p>
+
+        <a class="project-link"
+           href="https://yudistirapanduwinata25-crypto.github.io/p-11-uts/edutrack/"
+           target="_blank" rel="noopener">
+          Lihat Proyek ↗
+        </a>
+      </div>
+
+      <!-- PROJECT 6 -->
+      <div class="project-card">
+        <a class="project-image"
+           href="https://yudistirapanduwinata25-crypto.github.io/p-11-uts/velora/"
+           target="_blank" rel="noopener">
+
+          <img src="img/projects/project-6.jpg"
+               alt="Velora Toko Sepatu"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+          <span class="image-fallback">
+            Foto Velora belum ditemukan
+          </span>
+        </a>
+
+        <h3>Velora Toko Sepatu</h3>
+        <p>Website e-commerce untuk toko sepatu.</p>
+
+        <a class="project-link"
+           href="https://yudistirapanduwinata25-crypto.github.io/p-11-uts/velora/"
+           target="_blank" rel="noopener">
+          Lihat Proyek ↗
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+
+  <!-- CERTIFICATES -->
+  <div class="tab-content" id="certificates">
+
+    <div class="section-heading">
+      <span class="section-label">MY CERTIFICATES</span>
+      <h2>My <span>Certificates</span></h2>
+      <p>Kumpulan sertifikat pembelajaran saya.</p>
+    </div>
+
+    <div class="certificate-grid">
+
+      <a class="certificate"
+         href="img/certificates/sertifikat-1.jpg"
+         target="_blank" rel="noopener">
+        <img src="img/certificates/sertifikat-1.jpg"
+             alt="Sertifikat 1">
+        <h3>Sertifikat 1</h3>
+        <p>Certificate of Achievement</p>
+      </a>
+
+      <a class="certificate"
+         href="img/certificates/sertifikat-2.jpg"
+         target="_blank" rel="noopener">
+        <img src="img/certificates/sertifikat-2.jpg"
+             alt="Sertifikat 2">
+        <h3>Sertifikat 2</h3>
+        <p>Certificate of Achievement</p>
+      </a>
+
+      <a class="certificate"
+         href="img/certificates/sertifikat-3.jpg"
+         target="_blank" rel="noopener">
+        <img src="img/certificates/sertifikat-3.jpg"
+             alt="Sertifikat 3">
+        <h3>Sertifikat 3</h3>
+        <p>Certificate of Achievement</p>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- ACHIEVEMENTS -->
+  <div class="tab-content" id="achievements">
+
+    <div class="section-heading">
+      <span class="section-label">MY ACHIEVEMENTS</span>
+      <h2>My <span>Achievements</span></h2>
+      <p>Kumpulan pencapaian dan dokumentasi saya.</p>
+    </div>
+
+    <div class="achievement-photo-grid">
+
+      <a href="img/achievements/achievement-1.jpg"
+         target="_blank" rel="noopener"
+         class="achievement-photo-card">
+        <img src="img/achievements/achievement-1.jpg"
+             alt="Achievement 1">
+        <div class="achievement-photo-overlay">
+          <span>↗ View Achievement</span>
+        </div>
+      </a>
+
+      <a href="img/achievements/achievement-2.jpg"
+         target="_blank" rel="noopener"
+         class="achievement-photo-card">
+        <img src="img/achievements/achievement-2.jpg"
+             alt="Achievement 2">
+        <div class="achievement-photo-overlay">
+          <span>↗ View Achievement</span>
+        </div>
+      </a>
+
+      <a href="img/achievements/achievement-3.jpg"
+         target="_blank" rel="noopener"
+         class="achievement-photo-card">
+        <img src="img/achievements/achievement-3.jpg"
+             alt="Achievement 3">
+        <div class="achievement-photo-overlay">
+          <span>↗ View Achievement</span>
+        </div>
+      </a>
+
+      <a href="img/achievements/achievement-4.jpg"
+         target="_blank" rel="noopener"
+         class="achievement-photo-card">
+        <img src="img/achievements/achievement-4.jpg"
+             alt="Achievement 4">
+        <div class="achievement-photo-overlay">
+          <span>↗ View Achievement</span>
+        </div>
+      </a>
+
+      <a href="img/achievements/achievement-5.jpg"
+         target="_blank" rel="noopener"
+         class="achievement-photo-card">
+        <img src="img/achievements/achievement-5.jpg"
+             alt="Achievement 5">
+        <div class="achievement-photo-overlay">
+          <span>↗ View Achievement</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- TECH STACK -->
+  <div class="tab-content" id="tech">
+
+    <div class="tech-grid">
+      <div>⚛️<span>React</span></div>
+      <div>🟨<span>JavaScript</span></div>
+      <div>🌐<span>HTML5</span></div>
+      <div>🎨<span>CSS3</span></div>
+      <div>🐍<span>Python</span></div>
+      <div>🐘<span>PHP</span></div>
+      <div>🗄️<span>MySQL</span></div>
+      <div>🔥<span>Firebase</span></div>
+      <div>💻<span>Git</span></div>
+      <div>📱<span>Flutter</span></div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="section-heading">
+    <span class="eyebrow">LET'S CONNECT</span>
+    <h2>Hubungi Saya</h2>
+    <p>Punya pertanyaan atau ingin bekerja sama? Kirim pesan kepada saya.</p>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Contact Information</h3>
+      <p>Silakan hubungi saya melalui informasi berikut.</p>
+
+      <div class="contact-item">
+        <span>✉</span>
+        <div><b>Email</b><small>yudistirapanduwinata78@gmail.com</small></div>
+      </div>
+      <div class="contact-item">
+        <span>⌖</span>
+        <div><b>Location</b><small>Indonesia</small></div>
+      </div>
+      <div class="contact-item">
+        <span>◉</span>
+        <div><b>Instagram</b><small>@yuu_dexlyn</small></div>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <label for="name">Nama</label>
+      <input type="text" id="name" placeholder="Nama kamu" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Email kamu" required>
+
+      <label for="message">Pesan</label>
+      <textarea id="message" placeholder="Tulis pesan..." required></textarea>
+
+      <button type="submit" class="btn primary">Kirim Pesan ↗</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <h3>Yudistira Panduwinata</h3>
+  <p>Designed with passion • © 2026 My Portfolio</p>
+</footer>
+
+<button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
